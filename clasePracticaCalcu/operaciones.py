@@ -12,3 +12,4 @@ def dividir(a, b):
         return a / b
     except ZeroDivisionError:
         print("Error: no se puede dividir por 0")
+        

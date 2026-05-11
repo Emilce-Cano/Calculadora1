@@ -29,4 +29,3 @@ while True:
     if otra != "s":
             print("hasta la proxima")
             break
-        
