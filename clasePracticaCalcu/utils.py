@@ -36,3 +36,4 @@ def resultado(result):
         print(f"el resultado es: {result}")
     else:
         print("No se pudo realizar la operacion")   
+        
